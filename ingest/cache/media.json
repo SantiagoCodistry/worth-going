@@ -14985,5 +14985,212 @@
  "og2:https://www.songkick.com/concerts/43520791-house-of-heavy-at-milkboy-philly?utm_medium=organic&utm_source=microformat": null,
  "og2:https://www.songkick.com/concerts/43553710-high-and-mighty-brass-band-at-sleepwalk?utm_medium=organic&utm_source=microformat": null,
  "og2:https://www.songkick.com/concerts/43451644-a-band-called-honalee-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
- "geo:Mamataco|Brooklyn|New York": null
+ "geo:Mamataco|Brooklyn|New York": null,
+ "og2:https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2026-12-06/": null,
+ "og2:https://planetprinceton.com/event/artist-winter-village/2026-12-06/": null,
+ "og2:https://planetprinceton.com/event/winery-weekend-music-series/2026-12-06/": null,
+ "og2:https://planetprinceton.com/event/festival-of-trees/2026-12-06/": null,
+ "og2:https://planetprinceton.com/event/illuminations-by-artist-jordan-eagles/2026-12-06/": null,
+ "og2:https://planetprinceton.com/event/holiday-strolling-entertainment-12/": null,
+ "og2:https://planetprinceton.com/event/winery-with-music-firepits-mulled-wine/2026-12-06/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=199792&type=planetprinceton-com&hash=0916d820028fff4758c5be9af0774b4f",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/winery-with-music-firepits-mulled-wine/2026-12-06/",
+  "w": 1200,
+  "h": 1682
+ },
+ "who2:Mach-Hommy": {
+  "role": "Haitian-American rapper",
+  "wiki": "Mach-Hommy"
+ },
+ "who2:Chanel Beads": {
+  "role": "American music group",
+  "wiki": "Chanel_Beads"
+ },
+ "wiki2:Mach-Hommy": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/MachHommy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Mach-Hommy",
+  "w": 1000,
+  "h": 939
+ },
+ "wiki2:Chanel_Beads": null,
+ "og2:https://newyorkcomedyclub.com/events/stand-up-on-the-spot-w-josh-johnson-lucas-zelnick-kevin-ryan-tim-butterly-jeremiah-watkins-surprise-guests": null,
+ "og2:https://luma.com/os7vnojb": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/oy/68bbad83-e7c2-472a-b89e-ebec3225bb14.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/os7vnojb",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/supabase-builder-day-new-york-city": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wz/beb79535-5174-4c66-9ef7-fc5a232f06d9.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/supabase-builder-day-new-york-city",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/c98wt6kc": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/1m/0408b269-fabd-42fa-a6f3-95556bfa0a28.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/c98wt6kc",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/wg4iqahy": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/28/4120684c-3623-4c82-9aee-7cfd3c838e2d.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/wg4iqahy",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/kck2i4to": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/a7/4678a829-5dbe-41cd-b47e-d85e8ff3f45d.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/kck2i4to",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/xnwkdjz5": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pg/07d32b92-5e2f-4acd-a0a6-def5079fedf9.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/xnwkdjz5",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/neuehousexdieux-cwht": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/c5/d93e4f83-9d13-46f5-a372-e5108ed9aa77.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/neuehousexdieux-cwht",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/zzzdrsjw": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/bm/efd0969a-66e2-4ec4-9c93-5cdf7c2e9d73.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/zzzdrsjw",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/7q6gaj46": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/zh/7a7db71b-a3c4-4e59-89a8-8afa71dc7d60.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/7q6gaj46",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/1xz742jh": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/u7/20089a11-27a1-4b8f-bf1a-e8d0b3bce28e.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/1xz742jh",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/4c5ognfg": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xf/24abdb97-fc61-4471-9ebe-d90c047c3485.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/4c5ognfg",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/prpmii8m": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/06/fb1c3dc8-178a-48f8-9769-ee4bf9728115.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/prpmii8m",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Jai Wolf": {
+  "role": "American electronic music producer (born 1991)",
+  "wiki": "Jai_Wolf"
+ },
+ "wiki2:Jai_Wolf": null,
+ "og2:https://www.songkick.com/concerts/43557627-chanel-beads-at-babys-all-right?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://princetonhistory.org/events/museum-admission-and-grounds-tour-42/": null,
+ "og2:https://luma.com/oggjcok5": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4v/4a4f2fa1-295a-4346-bc82-e78d2ba2ff85.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/oggjcok5",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Rockapella": {
+  "role": "American a cappella musical group",
+  "wiki": "Rockapella"
+ },
+ "wiki2:Rockapella": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rockapella_2013.jpg/1280px-Rockapella_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Rockapella",
+  "w": 2048,
+  "h": 1365
+ },
+ "og2:https://www.songkick.com/concerts/43443350-whores-at-saint-vitus-bar?utm_medium=organic&utm_source=microformat": null,
+ "who2:Sara Bareilles": {
+  "role": "American singer, songwriter, and actress (born 1979)",
+  "wiki": "Sara_Bareilles"
+ },
+ "wiki2:Sara_Bareilles": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sara_Bareilles_Come_See_Me_In_The_Good_Light_2025.jpg/1280px-Sara_Bareilles_Come_See_Me_In_The_Good_Light_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Sara_Bareilles",
+  "w": 2222,
+  "h": 3333
+ },
+ "og2:https://www.songkick.com/concerts/43555887-cassandra-jenkins-at-babys-all-right?utm_medium=organic&utm_source=microformat": null,
+ "who2:Phish": {
+  "role": "American rock band",
+  "wiki": "Phish"
+ },
+ "wiki2:Phish": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Phish_Hartford_06.18.10_%284840368445%29.jpg/1280px-Phish_Hartford_06.18.10_%284840368445%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Phish",
+  "w": 3264,
+  "h": 2448
+ },
+ "og2:https://www.songkick.com/concerts/43558110-emily-king-at-pocket-jazz-club?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43391630-ripe-at-brooklyn-bowl?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://planetprinceton.com/event/special-exhibitions-tour-basquiat-the-blue-ribbon-paintings-and-the-art-of-reproduction/2026-12-19/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=199725&type=planetprinceton-com&hash=9a4e27901f62acadf79f5c1bbcf4681d",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/special-exhibitions-tour-basquiat-the-blue-ribbon-paintings-and-the-art-of-reproduction/2026-12-19/",
+  "w": 1200,
+  "h": 1326
+ },
+ "og2:https://www.songkick.com/concerts/43529640-samara-joy-at-marian-anderson-hall-kimmel-center?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43558385-outernational-at-bowery-palace?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43445167-locals-only-at-house-of-independents?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43413599-patrick-topping-at-refuge?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43470345-neon-queen-at-main-stage-city-winery-nyc?utm_medium=organic&utm_source=microformat": null,
+ "who2:Loudon Wainwright III": {
+  "role": "American musician (born 1946)",
+  "wiki": "Loudon_Wainwright_III"
+ },
+ "wiki2:Loudon_Wainwright_III": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/LoudonWainwrightIIIPerforming.jpg/1280px-LoudonWainwrightIIIPerforming.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Loudon_Wainwright_III",
+  "w": 3326,
+  "h": 2505
+ },
+ "og2:https://www.songkick.com/concerts/43294284-james-tonic-at-suzanne-roberts-theatre?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43451645-wood-flower-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43500408-morgan-garrett-at-johnny-brendas?utm_medium=organic&utm_source=microformat": null,
+ "who2:Michael Longfellow": {
+  "role": "American actor and comedian (born 1994)",
+  "wiki": "Michael_Longfellow"
+ },
+ "who2:Tisha Campbell": {
+  "role": "American actress and singer (born 1968)",
+  "wiki": "Tisha_Campbell"
+ },
+ "wiki2:Michael_Longfellow": null,
+ "wiki2:Tisha_Campbell": null,
+ "og2:https://www.songkick.com/concerts/43440343-smilo-and-the-ghost-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43503993-ravagers-at-nikki-lopez-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43525930-kerwin-claiborne-at-punch-line-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://todd-royce.helium-comedy.com/philadelphia/": null,
+ "og2:https://www.songkick.com/concerts/43300469-new-jersey-symphony-at-richardson-auditorium-alexander-hall?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43503594-down-to-the-wire-at-first-unitarian-church?utm_medium=organic&utm_source=microformat": null
 }
