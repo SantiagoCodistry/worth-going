@@ -15714,5 +15714,278 @@
  "og2:https://www.songkick.com/concerts/43541072-telescreens-at-alphaville?utm_medium=organic&utm_source=microformat": null,
  "og2:https://www.songkick.com/concerts/43560885-mechanical-canine-at-star-stable?utm_medium=organic&utm_source=microformat": null,
  "og2:https://www.songkick.com/concerts/43369688-elle-varner-at-city-winery-philadelphia?utm_medium=organic&utm_source=microformat": null,
- "geo:The Star Stable|Philadelphia|Philadelphia": null
+ "geo:The Star Stable|Philadelphia|Philadelphia": null,
+ "og2:https://newyorkcomedyclub.com/events/krystyna-hutchinson-drew-lynch-gastor-almonte-jilberto-soto": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/drew-tour-mic-jpeg-07f30c8c-drew-tour-mic-jpeg.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/krystyna-hutchinson-drew-lynch-gastor-almonte-jilberto-soto",
+  "w": 981,
+  "h": 660
+ },
+ "og2:https://luma.com/eatp0rue": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6k/f8daba33-c8d0-4b21-ba56-e8309673b80b.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/eatp0rue",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/jinglemingle": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/88/4ecd20f0-fe49-4b43-bde2-9ee1d88daffe.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/jinglemingle",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://planetprinceton.com/event/festival-of-trees/2026-12-10/": null,
+ "og2:https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2026-12-10/": null,
+ "who2:Midnight": {
+  "role": "American metal band",
+  "wiki": "Midnight_(band)"
+ },
+ "wiki2:Midnight_(band)": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Midnight_Party.San_Metal_Open_Air_2019_11.jpg/1280px-Midnight_Party.San_Metal_Open_Air_2019_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Midnight_(band)",
+  "w": 5472,
+  "h": 3648
+ },
+ "og2:https://luma.com/yimkbptw": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z6/1c01b0b3-d489-4553-b4cb-984703247427.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/yimkbptw",
+  "w": 800,
+  "h": 420
+ },
+ "who2:X-Cops": {
+  "role": "American rock band",
+  "wiki": "X-Cops_(band)"
+ },
+ "wiki2:X-Cops_(band)": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Xcops_at_930_club.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/X-Cops_(band)",
+  "w": 1026,
+  "h": 719
+ },
+ "og2:https://planetprinceton.com/event/illuminations-by-artist-jordan-eagles/2026-12-10/": null,
+ "og2:https://luma.com/the-su5d": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/km/639f76cb-c1e2-4ec9-a5d5-070adef614dc.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/the-su5d",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/rcfq7kn1": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2a/3fab9e07-3dc3-4357-9123-fa5e1ea63f21.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/rcfq7kn1",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Dylan Chambers": {
+  "role": "American rock band",
+  "wiki": "Moonalice"
+ },
+ "wiki2:Moonalice": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Moonalice_playing_in_Union_Square%2C_San_Francisco%2C_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Moonalice",
+  "w": 1080,
+  "h": 1080
+ },
+ "who2:Andre de Freitas": null,
+ "who2:Gallant": {
+  "role": "American singer-songwriter (born 1991)",
+  "wiki": "Gallant_(singer)"
+ },
+ "wiki2:Gallant_(singer)": null,
+ "who2:Standoperos - La Tombola": null,
+ "who2:Eleanor Kerrigan": null,
+ "who2:Cash Only Tony's": null,
+ "who2:Daisy Grenade": null,
+ "who2:Dave Koz": null,
+ "og2:https://www.songkick.com/concerts/43227827-they-are-gutting-a-body-of-water-at-warsaw?utm_medium=organic&utm_source=microformat": null,
+ "who2:Regina DeCicco": null,
+ "og2:https://luma.com/founders-hqzm": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4c/be74b9ad-109b-4bd6-967e-3782b5f19876.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/founders-hqzm",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Rhye": null,
+ "who2:Josh Gondelman": {
+  "role": "American writer and comedian",
+  "wiki": "Josh_Gondelman"
+ },
+ "wiki2:Josh_Gondelman": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/JoshGondelman-byPhilipRomano.jpg/1280px-JoshGondelman-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Josh_Gondelman",
+  "w": 4000,
+  "h": 6000
+ },
+ "who2:Sleep Tactics": null,
+ "og2:https://luma.com/tmoro9go": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/i2/d0d47885-66a9-4f57-bff8-07dc8e5d370b.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/tmoro9go",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/t3fdfxmq": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/vy/151a1d94-5deb-4415-a403-a319ac9eabe1.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/t3fdfxmq",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/h9p9xx8y": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gu/d2de93ad-b67d-43c5-a042-dd67b8547046.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/h9p9xx8y",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://www.songkick.com/concerts/43563452-roa-at-noto-philadelphia?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/TGNCOG1212": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/84/210da560-1209-4856-bb73-6a151541736f.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/TGNCOG1212",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-2026-12-15190000": {
+  "url": "https://newyorkcomedyclub.com/img/comedians/JessicaKirson-copy-0b3e0cdb-main-image.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-2026-12-15190000",
+  "w": 990,
+  "h": 660
+ },
+ "who2:Bonerama": {
+  "role": "American funk rock brass band",
+  "wiki": "Bonerama"
+ },
+ "wiki2:Bonerama": null,
+ "og2:https://newyorkcomedyclub.com/events/surprise-headliner-12-15-26-06-00-pm": {
+  "url": "https://newyorkcomedyclub.com/img/events/Secret-Headliner-April-16-Graphics-1072x680-2-dd14144d-main-image.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/surprise-headliner-12-15-26-06-00-pm",
+  "w": 1040,
+  "h": 660
+ },
+ "og2:https://artscouncilofprinceton.org/event/jam/2026-12-16/": null,
+ "og2:https://newyorkcomedyclub.com/events/brendan-sagalow-kevin-dombrowski-carolina-montesquieu-chris-scopo": null,
+ "og2:https://www.songkick.com/concerts/43542028-connie-diiamond-at-elevated-at-partake?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://newyorkcomedyclub.com/events/charles-mcbee-kaneez-surka-adam-ferrara-jake-velazquez": null,
+ "og2:https://newyorkcomedyclub.com/events/new-york-comedy-club-presents-2026-12-17200000": null,
+ "og2:https://www.songkick.com/concerts/43562748-synchronic-at-kung-fu-necktie?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://newyorkcomedyclub.com/events/anxiety-attack-ft-rebecca-kaplan-dan-lamorte-romy-rosner-tristian-bowling-paco-pacarro-mike-sicoli-12-17-26-10-25-pm": null,
+ "og2:https://luma.com/kk7i1ic8": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z2/d2ce038b-b650-4a6f-88ad-1c053ccc4ed2.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/kk7i1ic8",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Flatwaves": null,
+ "who2:Jim Breuer": {
+  "role": "American actor and comedian (born 1967)",
+  "wiki": "Jim_Breuer"
+ },
+ "wiki2:Jim_Breuer": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jim_Breuer_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Jim_Breuer",
+  "w": 1222,
+  "h": 1628
+ },
+ "og2:https://planetprinceton.com/event/jersey-art-meetup/2026-12-16/": null,
+ "who2:Grandmaster Flash": {
+  "role": "American DJ (born 1957)",
+  "wiki": "Grandmaster_Flash"
+ },
+ "wiki2:Grandmaster_Flash": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Grandmaster_Flash",
+  "w": 1186,
+  "h": 1586
+ },
+ "og2:https://newyorkcomedyclub.com/events/christmas-with-santi-espinosa": {
+  "url": "https://newyorkcomedyclub.com/img/events/Santi-2027-9a0608ba-main-image.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/christmas-with-santi-espinosa",
+  "w": 990,
+  "h": 660
+ },
+ "who2:Beenie Man": {
+  "role": "Jamaican dancehall DJ (born 1973)",
+  "wiki": "Beenie_Man"
+ },
+ "wiki2:Beenie_Man": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/BeenieMan2017_%28cropped%29.jpg/1280px-BeenieMan2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Beenie_Man",
+  "w": 1538,
+  "h": 1890
+ },
+ "og2:https://www.songkick.com/concerts/43561473-marc-devine-trio-at-mezzrow?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43465230-darren-fleet-at-punch-line-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43561563-ideasforconversations-at-babys-all-right?utm_medium=organic&utm_source=microformat": null,
+ "who2:DJ Cassidy": {
+  "role": "Disc jockey, record producer and MC (born 1981)",
+  "wiki": "DJ_Cassidy"
+ },
+ "wiki2:DJ_Cassidy": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/DJ_Cassidy.jpg/1280px-DJ_Cassidy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/DJ_Cassidy",
+  "w": 5616,
+  "h": 3744
+ },
+ "who2:3BallMTY": {
+  "role": "Mexican DJ trio",
+  "wiki": "3Ball_MTY"
+ },
+ "og2:https://www.songkick.com/concerts/43562848-doomsday-at-nikki-lopez-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43430331-said-the-sky-at-ave-live?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://planetprinceton.com/event/dinner-a-show-2/": null,
+ "who2:Samara Joy": {
+  "role": "American jazz singer (born 1999)",
+  "wiki": "Samara_Joy"
+ },
+ "wiki2:Samara_Joy": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Samara_Joy_INNt%C3%B6ne_12.jpg/1280px-Samara_Joy_INNt%C3%B6ne_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Samara_Joy",
+  "w": 4480,
+  "h": 6720
+ },
+ "og2:https://www.songkick.com/concerts/43540781-sasha-at-refuge-scholes?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43440478-zomboy-at-silo?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43562463-timalikesmusic-at-johnny-brendas?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43561846-h-pruz-at-cassette?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/pd10qxrl": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dq/ac9f2f52-c585-48d7-ba7a-91480b820964.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/pd10qxrl",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://www.songkick.com/concerts/43540045-emily-bate-at-johnny-brendas?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43563263-boozewa-at-ortliebs?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43493094-duunes-at-nikki-lopez-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43416391-cliff-eberhardt-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43562169-altered-state-at-kung-fu-necktie?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43519393-oliver-heldens-at-marquee?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43564818-dan-bern-at-godfrey-daniels?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43532782-lee-burridge-at-refuge-scholes?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://rachel-scanlon.helium-comedy.com/philadelphia/january-22-2027-7-00pm/": null,
+ "og2:https://www.songkick.com/concerts/43432061-matt-richards-at-logan-inn?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43527945-jokers-republic-at-milkboy?utm_medium=organic&utm_source=microformat": null,
+ "geo:Elevated at Partake|Long Island City|New York": {
+  "lat": 40.74962,
+  "lng": -73.94992
+ }
 }
