@@ -18657,5 +18657,281 @@
  "og2:https://shafi-hossain.helium-comedy.com/philadelphia/": null,
  "og2:https://www.songkick.com/concerts/43486525-messer-chups-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
  "geo:The Bungalow in Kimberton|Phoenixville|Philadelphia": null,
- "geo:winter jazzfest 2027|New York (NYC)|New York": null
+ "geo:winter jazzfest 2027|New York (NYC)|New York": null,
+ "og2:https://newyorkcomedyclub.com/events/good-eggs-ft-jessica-levin-seaton-smith-gary-vider-andy-haynes-matt-ruby-eric-walsh": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/screen-shot-2022-12-28-at-10-58-05-am-f5120f65-main-image-png-e9991772-screen-shot-2022-12-28-at-10-58-05-am-f5120f65-main-image-png.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/good-eggs-ft-jessica-levin-seaton-smith-gary-vider-andy-haynes-matt-ruby-eric-walsh",
+  "w": 959,
+  "h": 660
+ },
+ "og2:https://newyorkcomedyclub.com/events/new-jokes-newbies-2026-12-21214500": {
+  "url": "https://newyorkcomedyclub.com/img/events/New-Jokes-Newbie-1072-x-680-px-Blue-1-1d1b1125-main-image.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/new-jokes-newbies-2026-12-21214500",
+  "w": 1040,
+  "h": 660
+ },
+ "who2:Norm Lewis": {
+  "role": "American actor, singer (born 1963)",
+  "wiki": "Norm_Lewis"
+ },
+ "who2:Peter Cincotti": {
+  "role": "American singer-songwriter (born 1983)",
+  "wiki": "Peter_Cincotti"
+ },
+ "wiki2:Norm_Lewis": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/NormLewis-byPhilipRomano.jpg/1280px-NormLewis-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Norm_Lewis",
+  "w": 4000,
+  "h": 6000
+ },
+ "wiki2:Peter_Cincotti": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Peter_Cincotti_2.jpg/1280px-Peter_Cincotti_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Peter_Cincotti",
+  "w": 2635,
+  "h": 1659
+ },
+ "og2:https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2026-12-21/": null,
+ "og2:https://planetprinceton.com/event/festival-of-trees/2026-12-22/": null,
+ "who2:Tayler Yarish": null,
+ "who2:Room Service": null,
+ "who2:Alex Kumin": null,
+ "who2:Splintered Sunlight": null,
+ "og2:https://newyorkcomedyclub.com/events/jason-salmon-alex-kumin-gus-constantellis-monroe-martin-tayler-yarish": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/jason-salmon-headshot-jpeg-8a740fe1-jason-salmon-headshot-jpeg.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/jason-salmon-alex-kumin-gus-constantellis-monroe-martin-tayler-yarish",
+  "w": 1062,
+  "h": 660
+ },
+ "who2:Big Trip": null,
+ "who2:Eric Mintel Quartet": null,
+ "og2:https://www.songkick.com/concerts/43470470-bill-cunliffe-at-mezzrow?utm_medium=organic&utm_source=microformat": null,
+ "who2:Michael Brigante": null,
+ "who2:Tommy Armstrong": {
+  "role": "English poet, singer-songwriter and entertainer",
+  "wiki": "Tommy_Armstrong_(singer-songwriter)"
+ },
+ "wiki2:Tommy_Armstrong_(singer-songwriter)": null,
+ "who2:Eric Scott Reed": {
+  "role": "American jazz pianist and composer (born 1970)",
+  "wiki": "Eric_Reed_(musician)"
+ },
+ "wiki2:Eric_Reed_(musician)": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eric_Reed_-1030884.jpg/1280px-Eric_Reed_-1030884.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Eric_Reed_(musician)",
+  "w": 3951,
+  "h": 2967
+ },
+ "who2:Sarah Adelman": null,
+ "who2:Anna Copa Cabanna": null,
+ "who2:Vince Giordano & The Nighthawks": null,
+ "who2:Gerald Cannon": null,
+ "og2:https://www.songkick.com/concerts/43349552-vince-giordano-and-the-nighthawks-at-birdland-theater?utm_medium=organic&utm_source=microformat": null,
+ "who2:Streetlamp": null,
+ "who2:E.W. Harris": null,
+ "og2:https://luma.com/2cqqrqhn": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/th/446c2ca9-256b-42cf-baf3-de7de463800e.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/2cqqrqhn",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Jeremy Pelt": null,
+ "who2:Reggie Conquest": null,
+ "who2:Bonnie McFarlane": {
+  "role": "Canadian-American comedian and writer",
+  "wiki": "Bonnie_McFarlane"
+ },
+ "wiki2:Bonnie_McFarlane": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bonnie_McFarlane.jpg/1280px-Bonnie_McFarlane.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Bonnie_McFarlane",
+  "w": 2700,
+  "h": 3000
+ },
+ "who2:Joe Magnarelli": {
+  "role": "American jazz musician (born 1960)",
+  "wiki": "Joe_Magnarelli"
+ },
+ "wiki2:Joe_Magnarelli": null,
+ "who2:John Campanelli": null,
+ "who2:Eugene Tyler Band": null,
+ "og2:https://newyorkcomedyclub.com/events/new-york-comedy-club-presents-2026-12-26160000": null,
+ "og2:https://newyorkcomedyclub.com/events/eagle-witt-jatty-robinson-chase-durousseau-max-antonucci": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/eagle-witt-headshot-jpeg-63da0ef3-eagle-witt-headshot-jpeg.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/eagle-witt-jatty-robinson-chase-durousseau-max-antonucci",
+  "w": 922,
+  "h": 660
+ },
+ "og2:https://newyorkcomedyclub.com/events/ian-fidance-isiah-kelly-jason-choi-jesse-eigner": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/ian2-jpeg-936c08e5-ian2-jpeg.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/ian-fidance-isiah-kelly-jason-choi-jesse-eigner",
+  "w": 1146,
+  "h": 660
+ },
+ "og2:https://newyorkcomedyclub.com/events/laughing-buddha-comedy-2026-12-27160000": null,
+ "who2:Dar Williams": {
+  "role": "American singer-songwriter (born 1967)",
+  "wiki": "Dar_Williams"
+ },
+ "wiki2:Dar_Williams": null,
+ "og2:https://www.songkick.com/concerts/43441133-dar-williams-at-bell-house?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/8q25e8lf": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dk/615008bb-8a18-4161-b0b5-96785b4b0a68.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/8q25e8lf",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/gs873q36": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nw/58b2083a-7ba6-4ffa-8e5a-a92b976c602a.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/gs873q36",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://planetprinceton.com/event/winery-weekend-music-series/2026-12-26/": null,
+ "og2:https://www.songkick.com/concerts/43585869-yellow-claw-at-unknown-venue?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://planetprinceton.com/event/special-exhibitions-tour-basquiat-the-blue-ribbon-paintings-and-the-art-of-reproduction/2026-12-26/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=199725&type=planetprinceton-com&hash=9a4e27901f62acadf79f5c1bbcf4681d",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/special-exhibitions-tour-basquiat-the-blue-ribbon-paintings-and-the-art-of-reproduction/2026-12-26/",
+  "w": 1200,
+  "h": 1326
+ },
+ "og2:https://planetprinceton.com/event/winery-with-music-firepits-mulled-wine/2026-12-26/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=199792&type=planetprinceton-com&hash=0916d820028fff4758c5be9af0774b4f",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/winery-with-music-firepits-mulled-wine/2026-12-26/",
+  "w": 1200,
+  "h": 1682
+ },
+ "who2:Gareth Emery": {
+  "role": "British music producer and DJ (born 1980)",
+  "wiki": "Gareth_Emery"
+ },
+ "wiki2:Gareth_Emery": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gareth_Emery.jpg/1280px-Gareth_Emery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Gareth_Emery",
+  "w": 2645,
+  "h": 3328
+ },
+ "og2:https://planetprinceton.com/event/free-carillon-concert-at-princeton-university-2-2-2/2026-12-27/": null,
+ "who2:Told Slant": {
+  "role": "American indie folk band",
+  "wiki": "Told_Slant"
+ },
+ "wiki2:Told_Slant": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Told_Slant.jpg/1280px-Told_Slant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Told_Slant",
+  "w": 2325,
+  "h": 3573
+ },
+ "who2:Nappy Roots": {
+  "role": "American alternative rap band",
+  "wiki": "Nappy_Roots"
+ },
+ "wiki2:Nappy_Roots": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2004_NBA_All-Star_Jam_Session_-_Nappy_Roots.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Nappy_Roots",
+  "w": 940,
+  "h": 476
+ },
+ "og2:https://planetprinceton.com/event/special-exhibitions-tour-clay-has-memory-creative-lineages-from-africa/2026-12-27/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=200280&type=planetprinceton-com&hash=3502f64ba674b1f9ec45b9da61e3832c",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/special-exhibitions-tour-clay-has-memory-creative-lineages-from-africa/2026-12-27/",
+  "w": 1799,
+  "h": 1200
+ },
+ "og2:https://www.songkick.com/concerts/43391784-keenan-trevon-at-mercury-lounge?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43567791-gnoss-at-loreto-theater-sheen-center-for-thought-and-culture?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43553276-slick-rick-at-brooklyn-bowl?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43577090-obituary-at-saint-vitus-bar?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43454225-punch-line-philly-open-mic-night-at-callback-bar-punch-line-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/9bpxyr8g": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/tw/1e8fe0fd-5fad-473e-bc65-70c74c856395.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/9bpxyr8g",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/dg0crspl": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dj/0f7add72-18c2-4e5f-bfe4-a9383a415922.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/dg0crspl",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://www.songkick.com/concerts/43552616-pressing-strings-at-mauch-chunk-opera-house?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43533162-boy-golden-at-milkboy?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/n3zzcvsk": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/cw/2079ef5f-1b0a-4a22-acf5-065f736b20dc.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/n3zzcvsk",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/0mi3q5wq": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z1/8e44b197-f99b-4df0-9508-5f46a71824ea.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/0mi3q5wq",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://www.songkick.com/festivals/3806371-seb-lowe-us/id/43426149-seb-lowe-us-2027?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43530027-jane-eugene-at-city-winery-philadelphia?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/gpnhjke2": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4l/8d62ac6e-3922-41c0-ba19-da62548c8155.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/gpnhjke2",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://www.songkick.com/concerts/43502829-whisper-doll-at-zone-one-elsewhere?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43462859-joel-hoekstra-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43489623-genna-and-jesse-at-lansdowne-folk-club?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43510901-grace-potter-at-fm-kirby-center?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43478125-conrad-taylor-at-noto-philadelphia?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/idealist-u1tb": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wp/3c720ef9-13a6-4655-96d6-6f25a13f1393.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/idealist-u1tb",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://www.songkick.com/concerts/43510620-infected-mushroom-at-brooklyn-bowl-philadelphia?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/bj2wnlgn": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/0i/7aa95541-303a-4e0c-807e-18565b3ab84d.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/bj2wnlgn",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://planetprinceton.com/event/princeton-university-concerts-present-live-music-meditation-junction-trio/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=199246&type=planetprinceton-com&hash=cd02e4a1fdc0dd4ed5db99805592ec8d",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/princeton-university-concerts-present-live-music-meditation-junction-trio/",
+  "w": 1819,
+  "h": 1200
+ },
+ "og2:https://planetprinceton.com/event/princeton-university-concerts-present-junction-trio/": null,
+ "og2:https://planetprinceton.com/event/princeton-university-concerts-present-do-re-meet-pre-concert-friendly-overtures/": null,
+ "og2:https://planetprinceton.com/event/dahomey-2024/": null,
+ "og2:https://natalie-cuomo.helium-comedy.com/philadelphia/february-3-2027-7-30pm/": null,
+ "geo:New York (NYC)|New York (NYC)|New York": {
+  "lat": 40.73895,
+  "lng": -73.9752
+ },
+ "geo:Richardson Auditorium|Princeton|Princeton area": null
 }
