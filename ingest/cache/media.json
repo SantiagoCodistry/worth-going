@@ -18933,5 +18933,156 @@
   "lat": 40.73895,
   "lng": -73.9752
  },
- "geo:Richardson Auditorium|Princeton|Princeton area": null
+ "geo:Richardson Auditorium|Princeton|Princeton area": null,
+ "og2:https://newyorkcomedyclub.com/events/vinny-guadagnino-sarah-adelman-tata-sherise-ryan-beck": {
+  "url": "https://newyorkcomedyclub.com/img/comedians/S1170019-2-2-9a060815-main-image.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/vinny-guadagnino-sarah-adelman-tata-sherise-ryan-beck",
+  "w": 990,
+  "h": 660
+ },
+ "og2:https://newyorkcomedyclub.com/events/nice-try-ft-kaneez-surka-eric-neumann-danno-carter-eleanor-kerrigan-kevin-dombrowski": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/image-123650291-jpg-f5bd0b0f-image-123650291-jpg.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/nice-try-ft-kaneez-surka-eric-neumann-danno-carter-eleanor-kerrigan-kevin-dombrowski",
+  "w": 1114,
+  "h": 660
+ },
+ "og2:https://newyorkcomedyclub.com/events/ian-fidance-lily-lester-isiah-kelly-jason-choi-jesse-eigner": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/ian2-jpeg-936c08e5-ian2-jpeg.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/ian-fidance-lily-lester-isiah-kelly-jason-choi-jesse-eigner",
+  "w": 1146,
+  "h": 660
+ },
+ "og2:https://www.songkick.com/concerts/43349570-emma-smith-quartet-at-birdland-theater?utm_medium=organic&utm_source=microformat": null,
+ "who2:Mike Moreno": {
+  "role": "American jazz guitarist and composer",
+  "wiki": "Mike_Moreno"
+ },
+ "who2:Nicholas Payton": {
+  "role": "American musician (born 1973)",
+  "wiki": "Nicholas_Payton"
+ },
+ "wiki2:Nicholas_Payton": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/NicholasPayton5deMayo07Playing.jpg/1280px-NicholasPayton5deMayo07Playing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Nicholas_Payton",
+  "w": 1977,
+  "h": 2244
+ },
+ "wiki2:Mike_Moreno": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mike_Moreno_Criss_Cross.jpg/1280px-Mike_Moreno_Criss_Cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Mike_Moreno",
+  "w": 6720,
+  "h": 4480
+ },
+ "og2:https://www.songkick.com/concerts/43587454-raheem-devaughn-at-city-winery-nyc?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/festivals/3760788-damien-escobar/id/43587446-damien-escobar-2026?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43365403-harlem-gospel-choir-at-blue-note-jazz-club?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43349553-vince-giordano-and-the-nighthawks-at-birdland-theater?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://luma.com/wwm7f1v8": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ua/dc4ce79a-5980-46b8-900b-6952fd547bac.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/wwm7f1v8",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Joe Gatto": {
+  "role": "American comedian (born 1976)",
+  "wiki": "Joe_Gatto"
+ },
+ "wiki2:Joe_Gatto": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joe_Gatto_12_7_2024_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Joe_Gatto",
+  "w": 605,
+  "h": 971
+ },
+ "who2:Dylan Brady": {
+  "role": "American musician (born 1993)",
+  "wiki": "Dylan_Brady"
+ },
+ "wiki2:Dylan_Brady": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dylan_Brady.jpg/1280px-Dylan_Brady.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Dylan_Brady",
+  "w": 2047,
+  "h": 2730
+ },
+ "og2:https://newyorkcomedyclub.com/events/in-rhythm-comedy": null,
+ "og2:https://www.songkick.com/concerts/43589090-dj-diesel-shaquille-oneal-at-ave-live-philadelphia?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43520049-mike-lorenz-at-48-record-bar?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/festivals/3814946-sunday-funday-sunday-pass/id/43587459-sunday-funday-sunday-pass-2026?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43587475-vince-giordano-at-birdland-jazz-club?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43587477-jim-caruso-at-birdland-jazz-club?utm_medium=organic&utm_source=microformat": null,
+ "who2:Dan Bern": {
+  "role": "American singer-songwriter",
+  "wiki": "Dan_Bern"
+ },
+ "wiki2:Dan_Bern": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Dan_Bern_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Dan_Bern",
+  "w": 978,
+  "h": 1176
+ },
+ "og2:https://www.songkick.com/concerts/43385001-dolly-a-true-original-musical-at-st-james-theatre?utm_medium=organic&utm_source=microformat": null,
+ "who2:Wadada Leo Smith": {
+  "role": "American trumpeter and composer",
+  "wiki": "Wadada_Leo_Smith"
+ },
+ "og2:https://www.songkick.com/concerts/43583496-breaking-sound-at-pinkfrog-cafe?utm_medium=organic&utm_source=microformat": null,
+ "wiki2:Wadada_Leo_Smith": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Wadada_Leo_Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Wadada_Leo_Smith",
+  "w": 800,
+  "h": 519
+ },
+ "who2:Mei Semones": {
+  "role": "American musician",
+  "wiki": "Mei_Semones"
+ },
+ "og2:https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2026-12-22/": null,
+ "wiki2:Mei_Semones": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mei_Semones.jpg/1280px-Mei_Semones.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Mei_Semones",
+  "w": 4000,
+  "h": 6000
+ },
+ "og2:https://www.songkick.com/concerts/43515341-greyboy-allstars-at-le-poisson-rouge?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43414531-y2k-at-irving-plaza?utm_medium=organic&utm_source=microformat": null,
+ "who2:Dead Pioneers": {
+  "role": "American punk band",
+  "wiki": "Dead_Pioneers"
+ },
+ "wiki2:Dead_Pioneers": null,
+ "who2:Infected Mushroom": {
+  "role": "Israeli psytrance/electronica duo",
+  "wiki": "Infected_Mushroom"
+ },
+ "wiki2:Infected_Mushroom": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Infected_Mushroom_-_Shuni_2015_01_%28cropped%29.JPG/1280px-Infected_Mushroom_-_Shuni_2015_01_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Infected_Mushroom",
+  "w": 2032,
+  "h": 3047
+ },
+ "og2:https://www.songkick.com/concerts/43404984-david-ostwalds-louis-armstrong-eternity-band-at-birdland-jazz-club?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43584404-mimika-at-kung-fu-necktie?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/festivals/3814843-light-of-day-winterfest-27-presents-dramarama/id/43527352-light-of-day-winterfest-27-presents-dramarama-2027?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/festivals/3814577-funk-fest-showcase/id/43523303-funk-fest-showcase-2027?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43538014-res-at-public-records?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43544633-korra-obidi-at-milkboy?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43588612-blunt-force-at-nikki-lopez-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://planetprinceton.com/event/pop-up-talk-chief-conservator-bart-devolder/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=201003&type=planetprinceton-com&hash=d3801456619c46257b8d0eb166275097",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/pop-up-talk-chief-conservator-bart-devolder/",
+  "w": 1200,
+  "h": 1502
+ }
 }
