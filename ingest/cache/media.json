@@ -19823,5 +19823,189 @@
  "og2:https://www.songkick.com/concerts/43583705-yaya-bey-at-union-pool?utm_medium=organic&utm_source=microformat": null,
  "og2:https://www.songkick.com/concerts/43458263-miguel-atwoodferguson-at-roulette?utm_medium=organic&utm_source=microformat": null,
  "og2:https://www.songkick.com/concerts/43509421-clover-at-berlin-under-a?utm_medium=organic&utm_source=microformat": null,
- "og2:https://www.songkick.com/concerts/43383864-ruth-b-at-babys-all-right?utm_medium=organic&utm_source=microformat": null
+ "og2:https://www.songkick.com/concerts/43383864-ruth-b-at-babys-all-right?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://newyorkcomedyclub.com/events/mike-figs-jatty-robinson-maureen-langan-daniel-speiser": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/mike-figs-png-b1550a45-mike-figs-png.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/mike-figs-jatty-robinson-maureen-langan-daniel-speiser",
+  "w": 834,
+  "h": 660
+ },
+ "og2:https://luma.com/5ofhlivo": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ih/41a912be-5b89-4971-b085-29b8cfc56e65.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/5ofhlivo",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://newyorkcomedyclub.com/events/caroline-hanes-igor-martinez-jared-harvin-eeland-stribling": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/image-png-9965093d-image-png.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/caroline-hanes-igor-martinez-jared-harvin-eeland-stribling",
+  "w": 819,
+  "h": 660
+ },
+ "og2:https://newyorkcomedyclub.com/events/in-rhythm-comedy-ft-jared-waters-kaneez-surka-igor-martinez-jc-mendoza-samantha-santos": null,
+ "og2:https://luma.com/cm8h2col": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/z7/5f16f84c-76f9-43d0-801e-e688ee288dd3.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/cm8h2col",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/7azed6mn": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/sf/3f9bb0e4-2322-4dcf-a96e-9bd36eed44ba.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/7azed6mn",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2026-12-27/": null,
+ "og2:https://planetprinceton.com/event/winery-weekend-music-series/2026-12-27/": null,
+ "og2:https://newyorkcomedyclub.com/events/eeland-stribling-gracie-canaan-will-purpura-eric-walsh": {
+  "url": "https://newyorkcomedyclub.com/img/imagetest/aafb-headshot-1-png-0efb0c82-aafb-headshot-1-png.jpg",
+  "credit": "newyorkcomedyclub.com",
+  "link": "https://newyorkcomedyclub.com/events/eeland-stribling-gracie-canaan-will-purpura-eric-walsh",
+  "w": 837,
+  "h": 660
+ },
+ "og2:https://planetprinceton.com/event/festival-of-trees/2026-12-27/": null,
+ "og2:https://planetprinceton.com/event/winery-with-music-firepits-mulled-wine/2026-12-27/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=199792&type=planetprinceton-com&hash=0916d820028fff4758c5be9af0774b4f",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/winery-with-music-firepits-mulled-wine/2026-12-27/",
+  "w": 1200,
+  "h": 1682
+ },
+ "who2:Joshua Bell": {
+  "role": "American violinist and conductor",
+  "wiki": "Joshua_Bell"
+ },
+ "wiki2:Joshua_Bell": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Joshua_Bell.JPG/1280px-Joshua_Bell.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Joshua_Bell",
+  "w": 2564,
+  "h": 1709
+ },
+ "who2:Vince Giordano": {
+  "role": "American musician and bandleader (born 1952)",
+  "wiki": "Vince_Giordano"
+ },
+ "wiki2:Vince_Giordano": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Vince_Giordano_with_Bass_Sax_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Vince_Giordano",
+  "w": 1236,
+  "h": 1392
+ },
+ "og2:https://luma.com/h87me8kr": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/da/983f69ef-1419-4cab-98a8-4768617b632f.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/h87me8kr",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/girlswho-vkkm": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/f8/2a0a71f1-7e8c-41cb-8e8d-7198d2afd36f.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/girlswho-vkkm",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Morgan Garrett": {
+  "role": "American voice actress (born 1985)",
+  "wiki": "Morgan_Lauré_Garrett"
+ },
+ "wiki2:Morgan_Lauré_Garrett": null,
+ "who2:Mark Lettieri": {
+  "role": "American musician (born c. 1984)",
+  "wiki": "Mark_Lettieri"
+ },
+ "who2:Kiwi Jr.": {
+  "role": "Canadian indie rock band based in Toronto",
+  "wiki": "Kiwi_Jr."
+ },
+ "og2:https://luma.com/eb4pludv": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9l/86b9fd5c-2505-4ce7-9587-5a4defdb4b2e.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/eb4pludv",
+  "w": 800,
+  "h": 420
+ },
+ "wiki2:Mark_Lettieri": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mark_Lettieri.jpg/1280px-Mark_Lettieri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Mark_Lettieri",
+  "w": 2766,
+  "h": 4147
+ },
+ "wiki2:Kiwi_Jr.": null,
+ "og2:https://luma.com/dqouc4rq": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ck/1b049d2f-87e3-4d06-8345-4a3d2a301c8d.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/dqouc4rq",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Gary Bartz": {
+  "role": "American jazz saxophonist & singer (born 1940)",
+  "wiki": "Gary_Bartz"
+ },
+ "wiki2:Gary_Bartz": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Gary_Bartz_04.jpg/1280px-Gary_Bartz_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Gary_Bartz",
+  "w": 2266,
+  "h": 2705
+ },
+ "who2:Johnathan Blake": {
+  "role": "American jazz musician (born 1976)",
+  "wiki": "Johnathan_Blake"
+ },
+ "wiki2:Johnathan_Blake": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Johnathan_Blake_Oslo_Jazzfestival_2018_%28220743%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Johnathan_Blake",
+  "w": 900,
+  "h": 600
+ },
+ "who2:Grace Potter": {
+  "role": "American singer-songwriter and musician",
+  "wiki": "Grace_Potter"
+ },
+ "wiki2:Grace_Potter": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Grace_Grand_Point_North_2.jpg/1280px-Grace_Grand_Point_North_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Grace_Potter",
+  "w": 5472,
+  "h": 3648
+ },
+ "og2:https://www.songkick.com/concerts/43451651-badlees-at-sellersville-theater-1894?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43591436-thirsty-pirates-at-lucky?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43533276-kurt-rosenwinkel-at-jazzcultural?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43349877-omar-at-knockdown-center?utm_medium=organic&utm_source=microformat": null,
+ "who2:Audien": {
+  "role": "American DJ and producer",
+  "wiki": "Audien"
+ },
+ "wiki2:Audien": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/AudienCampaign-7.jpg/1280px-AudienCampaign-7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Audien",
+  "w": 2240,
+  "h": 3360
+ },
+ "og2:https://www.songkick.com/concerts/43568778-michael-rider-at-hart-bar?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43580702-drook-at-nikki-lopez-philly?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43495529-first-day-back-at-rotunda?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43536037-madgrrl-at-warehouse-on-watts?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43530055-dayme-arocena-at-zellerbach-theatre-annenberg-center-for-the-performing-arts-university-of-pennsylvania?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43516773-tyler-hilton-at-loft-city-winery-philadelphia?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://planetprinceton.com/event/princeton-university-concerts-present-danish-string-quartet/": null,
+ "og2:https://www.songkick.com/concerts/43488303-reversal-of-man-at-first-unitarian-church?utm_medium=organic&utm_source=microformat": null,
+ "geo:The Ave|Philadelphia|Philadelphia": {
+  "lat": 39.88804,
+  "lng": -75.15312
+ }
 }
