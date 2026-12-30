@@ -20305,5 +20305,255 @@
  "geo:Knockdown Center|Brooklyn|New York": {
   "lat": 40.71528,
   "lng": -73.91367
+ },
+ "og2:https://newyorkcomedyclub.com/events/jared-goldstein-greg-stone-ashton-womack-tata-sherise-stewart-fullerton": null,
+ "og2:https://planetprinceton.com/event/joint-effort-witherspoon-jackson-community-princeton-safe-streets/2026-12-30/": null,
+ "who2:Cassidy": {
+  "role": "American singer-songwriter and actor",
+  "wiki": "Cassidy_(musician)"
+ },
+ "wiki2:Cassidy_(musician)": null,
+ "who2:Horns": null,
+ "who2:Paul Virzi": null,
+ "who2:AMR": null,
+ "who2:Vegyn": null,
+ "who2:COBRAH": null,
+ "who2:Ian Asher": null,
+ "who2:Mickman": null,
+ "who2:Thought Process": null,
+ "who2:CHIC ft. Nile Rodgers": null,
+ "who2:Yellow Claw": null,
+ "who2:DJ Ez": null,
+ "who2:Pan-Pot": {
+  "role": "German electronic music group",
+  "wiki": "Pan-Pot"
+ },
+ "wiki2:Pan-Pot": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2015-07-19_6705_Pan-Pot_%28Sea_You%29.jpg/1280px-2015-07-19_6705_Pan-Pot_%28Sea_You%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Pan-Pot",
+  "w": 5097,
+  "h": 3398
+ },
+ "who2:Dan Jost": null,
+ "who2:POLO & PAN": null,
+ "who2:Nicole Zuraitis": {
+  "role": "American jazz vocalist, pianist, composer and arranger",
+  "wiki": "Nicole_Zuraitis"
+ },
+ "wiki2:Nicole_Zuraitis": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nicolezuraitis.jpg/1280px-Nicolezuraitis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Nicole_Zuraitis",
+  "w": 2732,
+  "h": 4096
+ },
+ "who2:The Slippery Chickens": null,
+ "who2:Yacht Rock Revue": {
+  "role": "American rock band",
+  "wiki": "Yacht_Rock_Revue"
+ },
+ "wiki2:Yacht_Rock_Revue": null,
+ "og2:https://luma.com/nyc-so8o": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pk/ef050bbc-6e35-44e1-a2b4-f9624133f9ad.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/nyc-so8o",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/d5e79214": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/k8/e642766f-4abb-4150-8563-471f63a6794c.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/d5e79214",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Gnoss": {
+  "role": "Scottish neotraditional folk band",
+  "wiki": "Gnoss"
+ },
+ "wiki2:Gnoss": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Womex24_gnoss_by_yannis_psathas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Gnoss",
+  "w": 1024,
+  "h": 684
+ },
+ "og2:https://luma.com/nymoun-evgp": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wc/c65fd013-73e0-4b4b-9029-5664550120c5.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/nymoun-evgp",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/sy8al05o": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nu/6a3bf06f-217f-4c3e-b3ff-90ba6f325688.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/sy8al05o",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/6gzusrzo": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/9e/f007bb6a-12d8-488a-a54d-05bb4cd2220d.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/6gzusrzo",
+  "w": 800,
+  "h": 420
+ },
+ "og2:https://luma.com/9n1ix3hi": {
+  "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hh/bccee124-1278-48f3-aca0-a66780c3768f.png",
+  "credit": "luma.com",
+  "link": "https://luma.com/9n1ix3hi",
+  "w": 800,
+  "h": 420
+ },
+ "who2:Amythyst Kiah": {
+  "role": "American singer-songwriter",
+  "wiki": "Amythyst_Kiah"
+ },
+ "wiki2:Amythyst_Kiah": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Amythyst_Kiah_-_Purbeck_Valley_Folk_Festival_2022_%2852319503250%29.jpg/1280px-Amythyst_Kiah_-_Purbeck_Valley_Folk_Festival_2022_%2852319503250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Amythyst_Kiah",
+  "w": 2048,
+  "h": 1365
+ },
+ "who2:Ruth B": {
+  "role": "Canadian singer and songwriter (born 1995)",
+  "wiki": "Ruth_B."
+ },
+ "who2:Kurt Rosenwinkel": {
+  "role": "American jazz musician and bandleader",
+  "wiki": "Kurt_Rosenwinkel"
+ },
+ "who2:Jean-Yves Thibaudet": {
+  "role": "French pianist (born 1961)",
+  "wiki": "Jean-Yves_Thibaudet"
+ },
+ "wiki2:Kurt_Rosenwinkel": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Jeff_%27Tain%27_Watts_Trio_25_november_2018_BIM_Amsterdam_-_Kurt_Rosenwinkel_%2851430761926%29.jpg/1280px-Jeff_%27Tain%27_Watts_Trio_25_november_2018_BIM_Amsterdam_-_Kurt_Rosenwinkel_%2851430761926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Kurt_Rosenwinkel",
+  "w": 4049,
+  "h": 3829
+ },
+ "who2:Bleech 9:3": {
+  "role": "Irish rock band",
+  "wiki": "Bleech_9:3"
+ },
+ "wiki2:Jean-Yves_Thibaudet": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jean-Yves_Thibaudet_Stanford_May_2026_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Jean-Yves_Thibaudet",
+  "w": 1200,
+  "h": 800
+ },
+ "wiki2:Bleech_9:3": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bleech_The_Grace_2025_06.jpg/1280px-Bleech_The_Grace_2025_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Bleech_9%3A3",
+  "w": 6000,
+  "h": 4000
+ },
+ "wiki2:Fatboy_Slim": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/P2N2023FatboySlim_3.jpg/1280px-P2N2023FatboySlim_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Fatboy_Slim",
+  "w": 3000,
+  "h": 2000
+ },
+ "who2:Aaron Chen": {
+  "role": "Australian comedian (born 1995)",
+  "wiki": "Aaron_Chen"
+ },
+ "wiki2:Aaron_Chen": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Comedian_Aaron_Chen.jpg/1280px-Comedian_Aaron_Chen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Aaron_Chen",
+  "w": 3666,
+  "h": 4583
+ },
+ "who2:Seb Lowe": {
+  "role": "English musician (born 2003)",
+  "wiki": "Seb_Lowe"
+ },
+ "wiki2:Seb_Lowe": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Seb_Lowe_performing_at_Leeds_Festival_in_2024.jpg/1280px-Seb_Lowe_performing_at_Leeds_Festival_in_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Seb_Lowe",
+  "w": 2048,
+  "h": 1536
+ },
+ "who2:Jane Eugene": {
+  "role": "British contemporary R&B group",
+  "wiki": "Loose_Ends_(band)"
+ },
+ "who2:First Day Back": {
+  "role": "American rock band",
+  "wiki": "Somos_(band)"
+ },
+ "og2:https://artscouncilofprinceton.org/event/sketch-in-jan27/": {
+  "url": "https://artscouncilofprinceton.org/wp-content/uploads/2026/10/sketchbookclub-header.webp",
+  "credit": "artscouncilofprinceton.org",
+  "link": "https://artscouncilofprinceton.org/event/sketch-in-jan27/",
+  "w": 1774,
+  "h": 998
+ },
+ "who2:Trey Magnifique": {
+  "role": "American internet personality and musician (born 1975)",
+  "wiki": "Brian_Wecht"
+ },
+ "who2:Tyler Hilton": {
+  "role": "American singer-songwriter and actor (born 1983)",
+  "wiki": "Tyler_Hilton"
+ },
+ "og2:https://www.songkick.com/concerts/43518082-alacranes-musical-at-palladium-times-square?utm_medium=organic&utm_source=microformat": null,
+ "wiki2:Tyler_Hilton": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Academy_Awards_afterparty_CUN_Tyler_Hilton.jpg/1280px-Academy_Awards_afterparty_CUN_Tyler_Hilton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Tyler_Hilton",
+  "w": 1428,
+  "h": 2139
+ },
+ "og2:https://www.songkick.com/concerts/43538720-sam-burton-at-milkboy?utm_medium=organic&utm_source=microformat": null,
+ "who2:Ani DiFranco": {
+  "role": "American musician (born 1970)",
+  "wiki": "Ani_DiFranco"
+ },
+ "wiki2:Ani_DiFranco": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ani_Difranco_Ancienne_Belgique.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "credit": "Wikimedia Commons",
+  "link": "https://en.wikipedia.org/wiki/Ani_DiFranco",
+  "w": 1117,
+  "h": 1280
+ },
+ "og2:https://www.songkick.com/concerts/43463211-richard-thompson-at-town-hall?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://www.songkick.com/concerts/43580334-raveena-at-happymonday-studio?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://planetprinceton.com/event/princeton-sketchbook-club-sketch-in/2027-01-26/": {
+  "url": "https://planetprinceton.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=200972&type=planetprinceton-com&hash=8264ed639305df4647888492d2584757",
+  "credit": "planetprinceton.com",
+  "link": "https://planetprinceton.com/event/princeton-sketchbook-club-sketch-in/2027-01-26/",
+  "w": 1774,
+  "h": 998
+ },
+ "og2:https://www.songkick.com/concerts/43513826-maddix-at-99-scott-ave?utm_medium=organic&utm_source=microformat": null,
+ "og2:https://artscouncilofprinceton.org/event/gallery-opening-shape-of-color/": {
+  "url": "https://artscouncilofprinceton.org/wp-content/uploads/2026/12/shapesofcolor.webp",
+  "credit": "artscouncilofprinceton.org",
+  "link": "https://artscouncilofprinceton.org/event/gallery-opening-shape-of-color/",
+  "w": 1322,
+  "h": 1280
+ },
+ "og2:https://artscouncilofprinceton.org/event/gallery-opening-of-place-placelessness-julie-langsam-fifteen-years/": {
+  "url": "https://artscouncilofprinceton.org/wp-content/uploads/2026/12/Campbell-County-Wyomin-Blue-Form-Color-Bars-2023-copy.webp",
+  "credit": "artscouncilofprinceton.org",
+  "link": "https://artscouncilofprinceton.org/event/gallery-opening-of-place-placelessness-julie-langsam-fifteen-years/",
+  "w": 1200,
+  "h": 903
+ },
+ "og2:https://artscouncilofprinceton.org/event/gallery-opening-monochromatic-myths/": null,
+ "geo:New York Comedy Club|241 East 24th Street, New York|New York": {
+  "lat": 40.73886,
+  "lng": -73.98084
  }
 }
